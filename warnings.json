@@ -1,0 +1,4 @@
+{
+  "before": "agents.defaults.sessionStore.agentId is missing; fixture/openclaw.json.bak retains \"123\" for the unchanged session.store. The removal may have been intentional, so Doctor left it unchanged. To restore this value, run \"openclaw config set agents.defaults.sessionStore.agentId '\"123\"' --strict-json\".",
+  "after": "agents.defaults.sessionStore.agentId is missing; fixture/openclaw.json.bak retains \"123\" for the unchanged session.store. The removal may have been intentional, so Doctor left it unchanged. To restore this value, run \"openclaw config set agents.defaults.sessionStore.agentId \"'123'\"\"."
+}
